@@ -1,0 +1,6 @@
+{
+  "name": "Nós.",
+  "description": "Uma experiência interativa e inesquecível para Duda & Paulo com memórias, constelações, mini-jogos e um pedido de namoro especial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
